@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎤 말로 스마트폰 제어"
+            android:textColor="#111827"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="#FFFFFF"
+            android:padding="14dp"
+            android:text="권한 상태 확인 중..."
+            android:textColor="#374151"
+            android:textSize="15sp" />
+
+        <Button
+            android:id="@+id/btnAccessibility"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="12dp"
+            android:text="접근성 설정 열기"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnMicPermission"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="8dp"
+            android:text="마이크 권한 허용"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnListen"
+            android:layout_width="match_parent"
+            android:layout_height="88dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#2563EB"
+            android:text="🎤 말로 명령하기"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/switchContinuous"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="10dp"
+            android:text="명령 후 연속 듣기 모드"
+            android:textColor="#1F2937"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvTranscript"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#FFFFFF"
+            android:minHeight="68dp"
+            android:padding="14dp"
+            android:text="여기에 인식된 말과 실행 결과가 표시됩니다."
+            android:textColor="#111827"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="지원되는 한국어 명령어"
+            android:textColor="#111827"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="#FFFFFF"
+            android:lineSpacingExtra="6dp"
+            android:padding="14dp"
+            android:text="• 화면 이동: 뒤로, 홈, 최근 앱, 알림 내려, 빠른 설정
+• 화면 기능: 화면 캡처, 화면 잠가
+• 스크롤: 아래로 내려, 위로 올려
+• 버튼 터치: (글자) 눌러 / 클릭 (예: 확인 눌러)
+• 앱 실행: 카톡, 티맵, 네이버지도, 유튜브, 설정, 카메라, 전화 열어
+• 소리/손전등: 소리 키워, 소리 줄여, 무음, 손전등 켜/꺼
+• 연결 설정: 와이파이 설정, 블루투스 설정"
+            android:textColor="#374151"
+            android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

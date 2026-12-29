@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">말로 제어</string>
+    <string name="accessibility_label">말로 제어 (음성 터치·화면 이동)</string>
+    <string name="accessibility_description">한국어 음성 명령으로 뒤로가기, 홈, 스크롤, 화면 버튼 터치, 알림창 열기를 대신 수행합니다.</string>
+</resources>
