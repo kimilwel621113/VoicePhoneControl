@@ -13,7 +13,7 @@ class CommandRouter(private val context: Context) {
 
     fun execute(rawText: String): String {
         val text = rawText.trim()
-        val norm = text.replace("\s+".toRegex(), "").lowercase()
+        val norm = text.replace("\\s+".toRegex(), "").lowercase()
         val svc = VoiceAccessibilityService.instance
 
         return when {
